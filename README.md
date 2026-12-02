@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:6C4AB6,100:60A5FA&height=200&section=header&text=Scarlett&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Turning%20ideas%20into%20code.&descSize=18&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:6C4AB6,100:60A5FA&height=200&section=header&text=Escarleht&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Turning%20ideas%20into%20code.&descSize=18&descAlignY=58" width="100%" />
 
 <a href="https://github.com/scarlett07">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Software+Developer;Curious+mind%2C+creative+solutions;Always+learning%2C+always+building" alt="Typing SVG" /> </a>
 
@@ -15,7 +15,7 @@ Turning ideas into code, and challenges into opportunities to grow.
 
 ✨ About Me
 
-Hi! I'm Scarlett, a developer passionate about technology, continuous learning, and building things that make a difference.
+Hi! I'm Escarleht, a developer passionate about technology, continuous learning, and building things that make a difference.
 
 💻 Interested in software development and creative problem-solving.
 🧩 I enjoy breaking down complex problems into simple solutions.
